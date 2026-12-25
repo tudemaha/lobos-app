@@ -8,7 +8,7 @@ This file provides guidance for AI agents and developers working on this codebas
 
 Lobos is a Spring Boot application featuring a REST API and a Thymeleaf web interface for managing vocabulary collections and grammar notes.
 
-- **Backend**: Spring Boot (Java 21), Spring Security, JDBC API (raw SQL via `JdbcTemplate`), MySQL
+- **Backend**: Spring Boot (Java 21, Spring Boot 4.2.1, Spring AI 2.1.1), Spring Security, JDBC API (raw SQL via `JdbcTemplate`), MySQL
 - **Frontend**: Thymeleaf templating engine, Tailwind CSS via CDN
 - **Auth**: Spring Security with JWT for REST APIs (`JwtAuthFilter`) & session support for web UI
 - **IDs**: UUID (auto-generated in MySQL via `DEFAULT (UUID())`, stored as `VARCHAR(36)`)

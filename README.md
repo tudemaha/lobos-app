@@ -24,7 +24,7 @@ A vocabulary and grammar management application built with **Spring Boot**. Lobo
 | Layer        | Technology                                                |
 | ------------ | --------------------------------------------------------- |
 | Language     | Java 21                                                   |
-| Framework    | Spring Boot 4.1.0                                         |
+| Framework    | Spring Boot 4.2.1, Spring AI 2.1.1                      |
 | Web / MVC    | Spring Web MVC, Thymeleaf                                 |
 | Security     | Spring Security (JWT for API, session for Web)            |
 | Database     | MySQL                                                     |
